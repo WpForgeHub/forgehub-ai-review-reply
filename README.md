@@ -26,6 +26,14 @@ BYOK AI comment and WooCommerce product review responder. Generate polite, conte
 | 1-2 Star Negative Review Apology & Support Escalation Template | — | ✅ |
 | Bulk AJAX Comment & Review Reply Queue (Save Draft or Auto-Publish) | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub AI Review & Comment Responder WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-ai-review-reply` to `/wp-content/plugins/`.
