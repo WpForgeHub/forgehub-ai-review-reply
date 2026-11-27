@@ -1,0 +1,58 @@
+# Copyright (C) 2026 WPForgeHub
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ForgeHub AI Review & Comment Responder 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wpforgehub.com/support/\n"
+"POT-Creation-Date: 2026-11-27 12:35+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: WPForgeHub <support@wpforgehub.com>\n"
+"Language-Team: WPForgeHub <support@wpforgehub.com>\n"
+"X-Domain: forgehub-ai-review-reply\n"
+
+#: forgehub-ai-review-reply.php
+msgid "Settings"
+msgstr ""
+
+#: forgehub-ai-review-reply.php
+msgid "Priority Support & Pro"
+msgstr ""
+
+#: includes/class-wpfh-arr-admin.php
+msgid "ForgeHub AI Review & Comment Responder"
+msgstr ""
+
+#: includes/class-wpfh-arr-admin.php
+msgid "AI Review Responder"
+msgstr ""
+
+#: includes/class-wpfh-arr-admin.php
+msgid "AI Reply Draft"
+msgstr ""
+
+#: includes/class-wpfh-arr-admin.php
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-wpfh-arr-admin.php
+msgid "Test API Connection"
+msgstr ""
+
+#: includes/class-wpfh-arr-ai.php
+msgid "Please enter an API key before testing the connection."
+msgstr ""
+
+#: includes/class-wpfh-arr-ai.php
+msgid "Comment could not be found."
+msgstr ""
+
+#: includes/class-wpfh-arr-ai.php
+msgid "API key is not configured. Open Settings > AI Review Responder to add your BYOK API key."
+msgstr ""
+
+#: includes/pro/class-wpfh-arr-pro.php
+msgid "Pro Bulk Comment & WooCommerce Review Reply Queue"
+msgstr ""

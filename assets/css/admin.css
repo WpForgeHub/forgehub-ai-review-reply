@@ -1,0 +1,223 @@
+/* ForgeHub AI Review & Comment Responder — WCAG 2.1 AA High-Contrast Admin Styles */
+.wpfh-arr-wrap {
+	max-width: 980px;
+	margin: 20px 20px 28px 0;
+	color: #0f172a;
+}
+
+.wpfh-arr-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 18px;
+}
+
+.wpfh-arr-header h1 {
+	margin: 0 0 6px;
+	font-size: 24px;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.wpfh-arr-subtitle {
+	margin: 0;
+	color: #334155;
+	font-size: 14px;
+}
+
+.wpfh-arr-edition-pill {
+	display: inline-block;
+	padding: 6px 14px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.wpfh-arr-edition-pill.is-free {
+	background: #e0f2fe;
+	color: #075985;
+	border: 1px solid #bae6fd;
+}
+
+.wpfh-arr-edition-pill.is-pro {
+	background: #dcfce7;
+	color: #166534;
+	border: 1px solid #86efac;
+}
+
+.wpfh-arr-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.wpfh-arr-card h2 {
+	margin: 0 0 12px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid #e2e8f0;
+	font-size: 16px;
+	color: #0f172a;
+}
+
+.wpfh-arr-check {
+	display: block;
+	margin-bottom: 8px;
+	color: #1e293b;
+}
+
+.wpfh-arr-inline-status {
+	display: inline-block;
+	margin-left: 10px;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.wpfh-arr-inline-status.is-ok {
+	color: #166534;
+}
+
+.wpfh-arr-inline-status.is-err {
+	color: #b91c1c;
+}
+
+.wpfh-arr-bulk-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	align-items: flex-end;
+	margin-top: 14px;
+}
+
+.wpfh-arr-bulk-controls label {
+	display: block;
+	margin-bottom: 4px;
+	color: #0f172a;
+}
+
+.wpfh-arr-bulk-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.wpfh-arr-progress-wrap {
+	margin-top: 16px;
+}
+
+.wpfh-arr-progress-bar {
+	height: 12px;
+	background: #e2e8f0;
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+#wpfh-arr-bulk-progress-fill {
+	height: 100%;
+	background: #0284c7;
+	transition: width 0.25s ease;
+}
+
+.wpfh-arr-log {
+	max-height: 220px;
+	overflow-y: auto;
+	background: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-radius: 6px;
+	padding: 10px 14px;
+	margin: 10px 0 0;
+	font-size: 13px;
+	color: #0f172a;
+}
+
+.wpfh-arr-log li {
+	margin-bottom: 6px;
+}
+
+.wpfh-arr-footer-note {
+	background: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 14px 18px;
+	color: #1e293b;
+	font-size: 13px;
+}
+
+.wpfh-arr-footer-note a {
+	font-weight: 600;
+	color: #0369a1;
+	margin-left: 6px;
+}
+
+/* Comments Screen Row Action & Inline Reply Status */
+.wpfh-arr-draft-btn {
+	color: #0369a1 !important;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.wpfh-arr-draft-btn:hover,
+.wpfh-arr-draft-btn:focus {
+	color: #075985 !important;
+	text-decoration: underline;
+}
+
+.wpfh-arr-reply-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin: 8px 0;
+	padding: 8px 12px;
+	border-radius: 6px;
+	background: #f0f9ff;
+	border: 1px solid #bae6fd;
+	color: #0c4a6e;
+	font-size: 13px;
+}
+
+.wpfh-arr-reply-bar.is-ok {
+	background: #dcfce7;
+	border-color: #86efac;
+	color: #166534;
+}
+
+.wpfh-arr-reply-bar.is-warn {
+	background: #fef3c7;
+	border-color: #fcd34d;
+	color: #92400e;
+}
+
+.wpfh-arr-reply-bar.is-err {
+	background: #fee2e2;
+	border-color: #fca5a5;
+	color: #991b1b;
+}
+
+/* Pro Saved Draft Preview Box */
+.wpfh-arr-saved-draft-box {
+	margin-top: 10px;
+	padding: 10px 12px;
+	background: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-left: 4px solid #0284c7;
+	border-radius: 6px;
+	color: #0f172a;
+}
+
+.wpfh-arr-saved-draft-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 6px;
+}
+
+.wpfh-arr-saved-draft-text {
+	margin: 0;
+	font-size: 13px;
+	color: #1e293b;
+}
